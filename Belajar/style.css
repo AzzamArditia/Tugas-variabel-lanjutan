@@ -1,0 +1,29 @@
+body {
+    background-color: #1D4533;
+    color: black;
+}
+
+.card {
+    background-color: #F7EAE0;
+    width: 500px;
+    padding: 20px;
+    margin: 60px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+    font-style: italic;
+}
+
+img {
+    width: 200px;
+    height: auto;
+}
+
+.informasi p {
+    margin-bottom: 15px;
+    font-size: large;
+}
